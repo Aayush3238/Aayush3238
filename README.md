@@ -1,128 +1,120 @@
 
 # Aayush Kumar
 
-### Software Developer | Full Stack | Backend Engineering | Applied AI
+**Software Developer · Full Stack · Backend Engineering · Applied AI**
 
-B.Tech CSE @ MAIT
+B.Tech CSE @ Maharaja Agrasen Institute of Technology (MAIT)
 
-I build full-stack applications and backend systems with a focus on reliability, scalable workflows, and practical AI applications.
+I build software systems with a focus on backend engineering, developer tooling, and applied AI. Interested in understanding how systems work under the hood — from data flow and retrieval to reliability and distributed processing.
 
 ```bash
 $ whoami
 Aayush Kumar
 
-$ current_focus
-backend engineering | full-stack development | applied AI
+$ currently_working_on
+  - Codebase intelligence and RAG systems
+  - Reliable backend infrastructure
+  - Full-stack product development
 
-$ exploring
-RAG | code intelligence | agentic systems
+$ interests
+  Backend Engineering | System Design | Applied AI
 ```
 
 ---
 
-## `01 / EXPERIENCE`
+## Experience
 
-**Software Developer Intern — Nexera**
+### Software Developer Intern — [Nexera](https://nexeraofficial.in/)
+`Feb 2026 — Present` · Remote
 
-Working on full-stack product development using modern JavaScript technologies.
+Working on web products across Nexera's academic and technology ecosystem.
 
-- Frontend development with React and Next.js.
-- Backend APIs and services using Node.js and Express.
-- Database integration and application workflows.
+- Contributing to full-stack product development using React, Next.js, Node.js and Express.
+- Working on dashboard experiences, backend APIs, authentication and database-driven workflows.
+- Improving existing product features with a focus on usability, maintainability and application flow.
+
+[Company Website](https://nexeraofficial.in/)
 
 ---
 
-## `02 / FEATURED PROJECTS`
+## Featured Projects
 
-### DevKnowledge
+### 01. DevKnowledge
 **AI-powered Codebase Intelligence Platform**
 
-Connect a GitHub repository, index its code structure and dependencies, and investigate the codebase through grounded AI-assisted workflows.
+[Live Demo](http://devknowledge.duckdns.org/)
 
-- Symbol and dependency indexing
-- Hybrid retrieval and RAG
-- Architecture exploration and impact analysis
-- Bounded, read-only agentic investigation
+Understand an unfamiliar codebase before changing it.
 
-`Python` `FastAPI` `Next.js` `PostgreSQL` `pgvector` `Redis`
+DevKnowledge turns a GitHub repository into an explorable knowledge base. Instead of relying on generic LLM responses, it analyzes code structure and retrieves relevant source context to answer engineering questions with file-level references.
 
-[Repository →](https://github.com/Aayush3238/DevKnowledge)
+**What it does**
+- **Code Understanding:** Parses code symbols and relationships to understand repository structure.
+- **Hybrid Retrieval:** Combines keyword and vector retrieval with reranking for relevant context.
+- **Source-grounded Answers:** Answers questions with references to the exact files and lines used.
+- **Incremental Indexing:** Keeps repository knowledge updated as code changes.
+- **Agentic Investigation:** Supports bounded, read-only investigation across a codebase.
 
-### EventRelay
-**Reliable Webhook Delivery Infrastructure**
+**Engineering focus:** AST-based analysis · Dependency Intelligence · RAG · Retrieval Pipeline · Source Attribution
 
-A webhook delivery platform built around at-least-once delivery semantics, durable event processing, and recovery.
-
-- Idempotent event ingestion
-- PostgreSQL-backed outbox
-- HMAC-signed webhook deliveries
-- Retry with exponential backoff
-- Delivery history and queue recovery
-
-`Node.js` `Express` `PostgreSQL` `Redis` `BullMQ` `React`
-
-[Repository →](https://github.com/Aayush3238/EventRelay)
-
-### PixelFlow
-**Image Processing & Optimization Platform**
-
-A full-stack image processing application with transformation workflows and caching.
-
-- Image processing with Sharp
-- Backend APIs and frontend integration
-- Redis-based caching
-- Supabase integration
-
-`React` `Express` `Node.js` `Sharp` `Redis` `Supabase`
-
-[Repository →](https://github.com/Aayush3238/PixelFlow) · [Live Demo →](https://pixel-flow-ashy.vercel.app/dashboard)
-
-### HomeHive
-**Real Estate Web Application**
-
-A real-estate application with property workflows, authentication, and seller communication.
-
-`Express` `EJS` `Tailwind CSS` `MongoDB` `Cloudinary`
-
-[Repository →](https://github.com/Aayush3238/HomeHive)
+**Stack:** Python · FastAPI · Next.js · PostgreSQL · pgvector · Redis
 
 ---
 
-## `03 / TECH STACK`
+### 02. EventRelay
+**Reliable Webhook Delivery Infrastructure**
 
-| Category | Technologies |
+[Live Demo](https://event-relay-brown.vercel.app/)
+
+A webhook infrastructure platform designed to make event delivery more reliable, observable and recoverable.
+
+EventRelay focuses on the difficult parts of webhook systems: duplicate events, failed deliveries, retries, signing and recovery.
+
+**What it does**
+- **Reliable Delivery:** Uses an asynchronous delivery pipeline with at-least-once delivery semantics.
+- **Idempotency:** Prevents duplicate processing through idempotency keys.
+- **Transactional Outbox:** Uses PostgreSQL as the source of truth for reliable event publishing.
+- **Secure Webhooks:** Supports HMAC-SHA256 signatures for payload verification.
+- **Retry & Recovery:** Handles failed deliveries through retry policies and recovery workflows.
+- **Queue-based Processing:** Uses Redis and BullMQ to coordinate background jobs.
+
+**Engineering focus:** Distributed Processing · Event-driven Architecture · Idempotency · Fault Recovery · Webhook Security
+
+**Stack:** Node.js · Express · PostgreSQL · Redis · BullMQ · React
+
+---
+
+## Technical Skills
+
+| Area | Technologies |
 |---|---|
 | Languages | C++, JavaScript, Python, SQL |
-| Frontend | React, Next.js, HTML, CSS, Tailwind CSS |
-| Backend | Node.js, Express |
+| Frontend | React, Next.js, Tailwind CSS |
+| Backend | Node.js, Express.js, FastAPI |
 | Databases | PostgreSQL, MongoDB, Redis, Supabase |
-| Processing & Real-time | Sharp, Socket.IO |
+| AI / Data | RAG, LangChain, Vector Search |
 | Tools | Git, GitHub, Docker, Postman |
 
 ---
 
-## `04 / CURRENTLY LEARNING`
+## Currently Learning
 
-- Applied AI and LLM application development
-- Retrieval-Augmented Generation (RAG)
-- Embeddings and semantic search
-- Agentic workflows and tool orchestration
-- Backend architecture and distributed systems
+- Applied AI — RAG pipelines and agentic systems
+- Backend architecture and system design
+- Data structures and algorithms
 
 ---
 
-## `05 / PROBLEM SOLVING`
+## Problem Solving
 
-[LeetCode](https://leetcode.com/u/kumar_aayussh/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/aayushkusn61)
-
----
-
-## `06 / CONNECT`
-
-[GitHub](https://github.com/Aayush3238) · [LinkedIn](https://www.linkedin.com/in/aayush-kumar-0b17a1316/) · [Email](mailto:aayushkumar3238@gmail.com) · [Resume](https://drive.google.com/file/d/1Ip4gCA7KP4E77PxuVwQdsXBmxl3OFeZu/view?usp=sharing)
+- [LeetCode](https://leetcode.com/u/kumar_aayussh/)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/profile/aayushkusn61)
 
 ---
 
-```bash
-$ echo "Always learning. Always building."
-```
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/aayush-kumar-0b17a1316/)
+- [GitHub](https://github.com/Aayush3238)
+- [Email](mailto:aayushkumar3238@gmail.com)
+- [Resume](https://drive.google.com/file/d/1Ip4gCA7KP4E77PxuVwQdsXBmxl3OFeZu/view?usp=sharing)
