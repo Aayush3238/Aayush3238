@@ -25,7 +25,7 @@ aayush@github:~$ cat current_focus.txt
 
 ## ~/experience
 
-**Software Developer Intern** @ [Nexera](https://nexeraofficial.in/)  
+**Software Developer ** @ [Nexera](https://nexeraofficial.in/)  
 `Feb 2026 – Present` · `Remote`
 
 <!-- TODO: replace with specific work: what you built, with what, and the result -->
